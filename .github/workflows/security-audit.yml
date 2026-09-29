@@ -6,9 +6,11 @@ on:
   pull_request:
     branches: [ "main" ]
 
+# Hier definieren wir die feingranularen Berechtigungen auf Workflow-Ebene
 permissions:
-  contents: read
-  security-events: write
+  contents: read           # Erlaubt das Auschecken des Codes
+  security-events: write   # Erlaubt das Hochladen von SARIF-Sicherheitsberichten
+  actions: read            # Erlaubt das Lesen von Action-Informationen
 
 jobs:
   audit:
@@ -19,12 +21,11 @@ jobs:
       - name: "Checkout Code"
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # Wichtig für Gitleaks, um die Historie zu prüfen
+          fetch-depth: 0
 
       - name: "Run Gitleaks (No License Required)"
         uses: gacts/gitleaks@v1
         id: gitleaks
-        # Diese Action läuft lizenzfrei und nutzt moderne Node-Standards
 
       - name: "Set up PHP (for CMS Audit)"
         uses: shivammathur/setup-php@v2
@@ -38,7 +39,6 @@ jobs:
           if [ -f composer.json ]; then
             composer install --pref-dist --no-progress
           fi
-          # Führt eine statische Analyse auf Level 5 durch (besser für den Einstieg)
           phpstan analyse src/ --level=5 --error-format=github || echo "PHPStan warnings detected"
 
       - name: "OWASP Dependency Check"
