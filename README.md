@@ -1,9 +1,11 @@
 # 🏰 Affronter Fortress AI Flat File CMS
 
-![Version](https://img.shields.io/badge/version-pre--alpha-orangehttps://img.shields.io/badge/status-active%20development-bluey](https://img.shields.io/badge/cess
-![Security](https://img.shields.io/badge/Security-y%20Design-red
-![Architecture](https://img.shields.io/badge/Architectureple
-![License](https://img.shdge/License-MIT-green
+<p align="center">
+  <img src="`https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=for-the-badge&logo=artificialintelligence&logoColor=white`" alt="Affronter II Badge">
+  <img src="`https://img.shields.io/badge/Mars%20Cosmetics-Premium%20Brand-orange?style=for-the-badge&logo=planetscale&logoColor=white`" alt="Mars Cosmetics Badge">
+  <img src="`https://img.shields.io/badge/PHP-%3E%3D%208.2-8892BF?style=for-the-badge&logo=php&logoColor=white`" alt="PHP Version">
+  <img src="`https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge`" alt="License">
+</p>
 
 ---
 
