@@ -1,19 +1,19 @@
 # 🏰 Affronter Fortress AI Flat File CMS
 
 <p align="center">
-  <img src="`https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=for-the-badge&logo=artificialintelligence&logoColor=white`" alt="Affronter II Badge">
-  <img src="`https://img.shields.io/badge/Mars%20Cosmetics-Premium%20Brand-orange?style=for-the-badge&logo=planetscale&logoColor=white`" alt="Mars Cosmetics Badge">
-  <img src="`https://img.shields.io/badge/PHP-%3E%3D%208.2-8892BF?style=for-the-badge&logo=php&logoColor=white`" alt="PHP Version">
-  <img src="`https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge`" alt="License">
+  <img src="https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=for-the-badge&logo=artificialintelligence&logoColor=white" alt="Affronter II Badge">
+  <img src="https://img.shields.io/badge/Mars%20Cosmetics-Premium%20Brand-orange?style=for-the-badge&logo=planetscale&logoColor=white" alt="Mars Cosmetics Badge">
+  <img src="https://img.shields.io/badge/PHP-%3E%3D%208.2-8892BF?style=for-the-badge&logo=php&logoColor=white" alt="PHP Version">
+  <img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge" alt="License">
 </p>
 
 ---
 
 # The Next Generation AI-Native Flat File Content Management Platform
 
-**Affronter Fortress AI Flat File CMS** is a modern, security-first, AI-native Content Management System designed for creators, organizations, agencies, developers, communities, documentation projects, knowledge platforms, and future AI ecosystems.
+**Affronter Fortress AI Flat File CMS** is a modern, security-first, AI-native Content Management System designed for creators, organizations, agencies, developers, communities, documentation projects[...]
 
-Unlike traditional CMS platforms that depend heavily on SQL databases, Affronter Fortress AI Flat File CMS embraces a lightweight, file-centric architecture focused on performance, maintainability, security, scalability, portability, and AI integration.
+Unlike traditional CMS platforms that depend heavily on SQL databases, Affronter Fortress AI Flat File CMS embraces a lightweight, file-centric architecture focused on performance, maintainability, se[...]
 
 The project combines:
 
