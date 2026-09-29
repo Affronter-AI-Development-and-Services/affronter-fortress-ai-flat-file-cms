@@ -1,0 +1,55 @@
+name: "Security & Quality Audit"
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  audit:
+    name: "Zero-Trust Security Scan"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "Checkout Code"
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: "Run Gitleaks (Secret Detection)"
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: "Set up PHP (for CMS Audit)"
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          coverage: none
+          tools: phpstan, psalm
+
+      - name: "PHPStan Static Analysis"
+        run: |
+          if [ -f composer.json ]; then
+            composer install --pref-dist --no-progress
+          fi
+          # Führt eine statische Analyse auf höchstem Sicherheitslevel (9) durch
+          phpstan analyse src/ --level=9 --error-format=github
+
+      - name: "OWASP Dependency Check"
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          project: "Affronter Fortress CMS"
+          path: "."
+          format: "SARIF"
+          out: "."
+
+      - name: "Upload SARIF Security Results"
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: dependency-check-report.sarif
