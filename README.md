@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=for-the-badge&logo=artificialintelligence&logoColor=white" alt="Affronter II Badge">
   <img src="https://img.shields.io/badge/Mars%20Cosmetics-Premium%20Brand-orange?style=for-the-badge&logo=planetscale&logoColor=white" alt="Mars Cosmetics Badge">
   <img src="https://img.shields.io/badge/PHP-%3E%3D%208.2-8892BF?style=for-the-badge&logo=php&logoColor=white" alt="PHP Version">
-  <img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
 </p>
 
 ---
@@ -618,6 +618,16 @@ The project aims to support:
 
 ---
 
+# Copilot team rules
+
+Customers and contributors using GitHub Copilot on this repository follow the team rules in [.github/copilot-instructions.md](.github/copilot-instructions.md):
+
+- Security by Design
+- OWASP
+- Least privilege
+- Privacy by Design
+
+Copilot applies these rules automatically when this repository is attached. Keep the file in forks so customer projects stay on the same laws.
 # 🤝 Contributing
 
 We welcome contributions in:
@@ -648,7 +658,7 @@ If you discover a vulnerability:
 
 Example:
 
-security@your-domain.com
+See SECURITY.md. Use GitHub private vulnerability reporting. Do not open a public issue.
 
 ---
 
