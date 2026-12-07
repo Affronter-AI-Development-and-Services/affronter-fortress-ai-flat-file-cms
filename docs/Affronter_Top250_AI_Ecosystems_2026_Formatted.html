@@ -1,0 +1,2635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Affronter AI Operations & Development Command Center - Top 250 AI Ecosystems 2026</title>
+<style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+    @page {
+        size: A4 portrait;
+        margin: 14mm 12mm 14mm 12mm;
+        @bottom-right {
+            content: "Page " counter(page) " of " counter(pages);
+            font-family: 'Inter', sans-serif;
+            font-size: 8pt;
+            color: #64748B;
+        }
+        @bottom-left {
+            content: "Affronter Fortress AI · Ecosystem Mars 2026";
+            font-family: 'Inter', sans-serif;
+            font-size: 8pt;
+            color: #64748B;
+        }
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1E293B;
+        background-color: #FFFFFF;
+        line-height: 1.5;
+        font-size: 9.5pt;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .cover-banner {
+        background: linear-gradient(135deg, #0B0F19 0%, #1E1B4B 40%, #31104B 70%, #450A0A 100%);
+        color: #FFFFFF;
+        padding: 24px 28px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .cover-title {
+        font-size: 20pt;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+        margin-bottom: 6px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cover-subtitle {
+        font-size: 11pt;
+        font-weight: 500;
+        color: #E2E8F0;
+        margin-bottom: 12px;
+    }
+
+    .badge-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .shield-badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 7.5pt;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+        color: #FFFFFF;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .intro-callout {
+        background: #F8FAFC;
+        border-left: 4px solid #6366F1;
+        padding: 12px 16px;
+        border-radius: 0 8px 8px 0;
+        margin-bottom: 20px;
+        font-size: 9.5pt;
+        color: #334155;
+    }
+
+    h2.section-header {
+        font-size: 13pt;
+        font-weight: 800;
+        color: #0F172A;
+        margin: 24px 0 12px 0;
+        padding-bottom: 6px;
+        border-bottom: 2px solid #E2E8F0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        page-break-after: avoid;
+    }
+
+    .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-bottom: 24px;
+        page-break-inside: avoid;
+    }
+
+    .kpi-card {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        padding: 10px 12px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+        border-top: 3px solid #6366F1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .kpi-title {
+        font-size: 7.5pt;
+        font-weight: 700;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 4px;
+    }
+
+    .kpi-value {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11pt;
+        font-weight: 700;
+        color: #1E1B4B;
+        margin-bottom: 4px;
+    }
+
+    .kpi-desc {
+        font-size: 7.5pt;
+        color: #64748B;
+        line-height: 1.3;
+    }
+
+    .copilots-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-bottom: 24px;
+        page-break-inside: avoid;
+    }
+
+    .copilot-card {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        padding: 12px 14px;
+        border-left: 4px solid #3B82F6;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+
+    .copilot-card:nth-child(2) { border-left-color: #8B5CF6; }
+    .copilot-card:nth-child(3) { border-left-color: #EC4899; }
+    .copilot-card:nth-child(4) { border-left-color: #10B981; }
+    .copilot-card:nth-child(5) { border-left-color: #F59E0B; }
+    .copilot-card:nth-child(6) { border-left-color: #6366F1; }
+
+    .copilot-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 6px;
+    }
+
+    .copilot-title {
+        font-size: 10pt;
+        font-weight: 700;
+        color: #0F172A;
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 7pt;
+        letter-spacing: 0.2px;
+    }
+
+    .copilot-sub {
+        font-size: 8.5pt;
+        font-weight: 600;
+        color: #475569;
+        margin-bottom: 6px;
+    }
+
+    .copilot-body {
+        font-size: 8pt;
+        color: #64748B;
+        line-height: 1.4;
+    }
+
+    /* Table styles */
+    table.styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 8.5pt;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #E2E8F0;
+    }
+
+    table.styled-table thead th {
+        background: #0F172A;
+        color: #FFFFFF;
+        padding: 8px 10px;
+        font-weight: 700;
+        text-align: left;
+        font-size: 8pt;
+        letter-spacing: 0.3px;
+        border-bottom: 2px solid #334155;
+    }
+
+    table.styled-table tbody tr {
+        border-bottom: 1px solid #F1F5F9;
+    }
+
+    table.styled-table tbody tr:nth-child(even) {
+        background-color: #F8FAFC;
+    }
+
+    table.styled-table tbody td {
+        padding: 6px 10px;
+        vertical-align: middle;
+        color: #334155;
+    }
+
+    .rank-cell {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+        text-align: center;
+        color: #0F172A;
+    }
+
+    .eco-name {
+        font-weight: 700;
+        color: #0F172A;
+    }
+
+    .score-cell {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+        color: #1E293B;
+        text-align: center;
+        background: #F1F5F9;
+        border-radius: 4px;
+        padding: 2px 6px;
+        display: inline-block;
+    }
+
+    .tier-divider {
+        background: linear-gradient(135deg, #1E293B, #334155);
+        color: #FFFFFF;
+        padding: 8px 12px;
+        font-weight: 700;
+        font-size: 8.5pt;
+        letter-spacing: 0.5px;
+        border-top: 2px solid #0F172A;
+        page-break-after: avoid;
+    }
+
+    .tier-divider.tier-1 { background: linear-gradient(135deg, #1E3A8A, #2563EB); }
+    .tier-divider.tier-2 { background: linear-gradient(135deg, #064E3B, #059669); }
+    .tier-divider.tier-3 { background: linear-gradient(135deg, #4C1D95, #7C3AED); }
+    .tier-divider.tier-4 { background: linear-gradient(135deg, #78350F, #D97706); }
+
+    /* Atlas Table (Table 3) */
+    .atlas-table td {
+        vertical-align: top !important;
+        padding: 10px 12px !important;
+    }
+
+    .atlas-table ol {
+        margin-left: 14px;
+        font-size: 7.5pt;
+        color: #475569;
+        line-height: 1.4;
+    }
+
+    .atlas-table ol li {
+        margin-bottom: 2px;
+    }
+
+    .atlas-table ol li strong {
+        color: #0F172A;
+    }
+
+    /* Magiccard full width */
+    .footer-magiccard {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+        padding: 14px 18px;
+        margin-bottom: 14px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        page-break-inside: avoid;
+    }
+
+    .magiccard-1 { border-left: 5px solid #2563EB; }
+    .magiccard-2 { border-left: 5px solid #D97706; }
+    .magiccard-3 { border-left: 5px solid #10B981; }
+
+    .magiccard-title {
+        font-size: 11pt;
+        font-weight: 800;
+        color: #0F172A;
+        margin-bottom: 6px;
+    }
+
+    .magiccard-content {
+        font-size: 8.5pt;
+        color: #475569;
+        line-height: 1.5;
+    }
+
+    .magiccard-content ul {
+        margin-left: 18px;
+        margin-top: 6px;
+    }
+
+    .magiccard-content ul li {
+        margin-bottom: 4px;
+    }
+
+    pre.code-box {
+        background: #0F172A;
+        color: #E2E8F0;
+        padding: 12px 14px;
+        border-radius: 8px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 7.5pt;
+        line-height: 1.4;
+        overflow-x: auto;
+        margin: 10px 0 16px 0;
+        page-break-inside: avoid;
+    }
+
+    .pillars-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+    }
+
+    .pillar-card {
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        padding: 10px 12px;
+    }
+
+    .pillar-title {
+        font-size: 8.5pt;
+        font-weight: 700;
+        color: #0F172A;
+        margin-bottom: 4px;
+    }
+
+    .pillar-desc {
+        font-size: 7.5pt;
+        color: #64748B;
+        line-height: 1.35;
+    }
+
+    .page-break {
+        page-break-before: always;
+    }
+    
+</style>
+</head>
+<body>
+
+<!-- Cover Banner -->
+<div class="cover-banner">
+    <div class="cover-title">🪐 Affronter AI Operations & Development Command Center</div>
+    <div class="cover-subtitle">🏰 Affronter Fortress AI Flat File CMS · Ecosystem Mars · 2026–2035</div>
+    <div class="badge-strip">
+        <span class="shield-badge" style="background:#8B5CF6;">Affronter II · AI Dev & Services</span>
+        <span class="shield-badge" style="background:#EA580C;">Mars Cosmetics · Brand</span>
+        <span class="shield-badge" style="background:#4F46E5;">PHP >= 8.2</span>
+        <span class="shield-badge" style="background:#16A34A;">License · MIT</span>
+        <span class="shield-badge" style="background:#DC2626;">Zero Trust | OWASP</span>
+        <span class="shield-badge" style="background:#0284C7;">MCP Server · cms-blogger.eu</span>
+    </div>
+</div>
+
+<div class="intro-callout">
+    <strong>Welcome to the central operations, knowledge, and development workspace.</strong><br>
+    Autonomous AI agents, global ecosystem integrations, security-by-design, enterprise governance, and internal knowledge search converge with the flat-file architecture of the <strong>Affronter Fortress AI Flat File CMS</strong>.
+</div>
+
+<!-- Mars Target Dashboard (16 Tiles) -->
+<h2 class="section-header">📊 Mars Target Dashboard (16 KPI Tiles)</h2>
+<div class="kpi-grid">
+
+    <div class="kpi-card">
+        <div class="kpi-title">🔴 MARS · PLANET</div>
+        <div class="kpi-value">3,389.5 km</div>
+        <div class="kpi-desc">Mean radius, about 53% of Earth’s radius.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🕒 MARS TIME</div>
+        <div class="kpi-value">24 h 39 min 35 s</div>
+        <div class="kpi-desc">Length of a mean solar day (sol).</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">📅 MARS YEAR</div>
+        <div class="kpi-value">≈ 687 Earth days</div>
+        <div class="kpi-desc">Time for one orbit around the Sun.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">☀️ DISTANCE TO THE SUN</div>
+        <div class="kpi-value">≈ 228 million km</div>
+        <div class="kpi-desc">Mean distance, about 1.52 AU.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🌫️ ATMOSPHERE</div>
+        <div class="kpi-value">95% CO₂</div>
+        <div class="kpi-desc">Thin atmosphere, mostly carbon dioxide.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🌡️ TEMPERATURE</div>
+        <div class="kpi-value">≈ −63 °C</div>
+        <div class="kpi-desc">Mean surface temperature with large swings.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🪶 GRAVITY</div>
+        <div class="kpi-value">3.71 m/s²</div>
+        <div class="kpi-desc">About 38% of Earth’s gravity.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🧭 AXIAL TILT</div>
+        <div class="kpi-value">≈ 25.2°</div>
+        <div class="kpi-desc">Similar to Earth, which is why Mars has seasons.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🪐 SOLAR SYSTEM</div>
+        <div class="kpi-value">4th planet</div>
+        <div class="kpi-desc">One of 8 planets orbiting a single star.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🌑 MOONS</div>
+        <div class="kpi-value">Phobos & Deimos</div>
+        <div class="kpi-desc">Two small, irregularly shaped moons.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🏔️ RECORD · VOLCANO</div>
+        <div class="kpi-value">Olympus Mons</div>
+        <div class="kpi-desc">About 21.9 km high, one of the tallest volcanoes in the Solar System.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🏜️ RECORD · CANYON</div>
+        <div class="kpi-value">Valles Marineris</div>
+        <div class="kpi-desc">Canyon system about 4,000 km long.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">📡 SIGNAL DELAY</div>
+        <div class="kpi-value">≈ 3–22 min</div>
+        <div class="kpi-desc">One-way radio delay to Earth, depending on planetary positions.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🤖 MISSION TO MARS</div>
+        <div class="kpi-value">Autonomy</div>
+        <div class="kpi-desc">Robotics, AI, power supply and fail-safe communication.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🗂️ SHAREPOINT · INVENTORY <kbd>ESTIMATE</kbd></div>
+        <div class="kpi-value">≈ 850 Sites</div>
+        <div class="kpi-desc">Indicative figure provided by the operator.</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-title">🛡️ SHAREPOINT · GOVERNANCE</div>
+        <div class="kpi-value">Inventory · Activity · Quality</div>
+        <div class="kpi-desc">Owner coverage, storage trend, external sharing, last activity.</div>
+    </div>
+</div>
+
+<!-- 6 AI Copilots -->
+<h2 class="section-header">🤖 Affronter AI Magiccards: The 6 AI Copilots</h2>
+<div class="copilots-grid">
+
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">🛡️ Affronter Security Copilot</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 01</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">SECURITY · VISION / IN DEVELOPMENT</span>
+            </div>
+        </div>
+        <div class="copilot-sub">Security Intelligence & Incident Assistance</div>
+        <div class="copilot-body">Investigates login events, role changes, file integrity and suspicious admin activity, within the user’s permissions.<br><br>- ▸ **Explain events**<br>- ▸ **Correlate findings**<br>- ▸ **Prepare incident tickets**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">🔭 Search Intelligence Agent</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 02</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">SEARCH · ARCHITECTURE CONCEPT</span>
+            </div>
+        </div>
+        <div class="copilot-sub">Internal Search & Knowledge Discovery</div>
+        <div class="copilot-body">Searches approved CMS, shop, knowledge and operations data, role-based and with traceable sources.<br><br>- ▸ **Search across platforms**<br>- ▸ **Show sources**<br>- ▸ **Summarize knowledge**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">🎫 AI Ticketing Copilot</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 03</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">SUPPORT · PROTOTYPE PLANNED</span>
+            </div>
+        </div>
+        <div class="copilot-sub">Support, Development & Security Ticketing</div>
+        <div class="copilot-body">Turns problem descriptions into structured draft tickets for support, development or security, in a controlled way.<br><br>- ▸ **Create drafts**<br>- ▸ **Classify cases**<br>- ▸ **Prepare escalations**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">🧩 WordPress Operations Copilot</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 04</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">DEVELOPMENT · PLANNED INTEGRATION</span>
+            </div>
+        </div>
+        <div class="copilot-sub">WordPress, WooCommerce & CommunityOS</div>
+        <div class="copilot-body">Helps authorized users with internal search, system documentation, security events and support processes.<br><br>- ▸ **Find content**<br>- ▸ **Explain the back end**<br>- ▸ **Prepare support cases**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">🛒 PrestaShop Operations Copilot</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 05</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">COMMERCE · PLANNED INTEGRATION</span>
+            </div>
+        </div>
+        <div class="copilot-sub">Back Office & Commerce Assistance</div>
+        <div class="copilot-body">Extends the back office with internal search, module and hook context, security support and ticket preparation.<br><br>- ▸ **Search shop data**<br>- ▸ **Explain modules**<br>- ▸ **Prepare tickets**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+    <div class="copilot-card">
+        <div class="copilot-header">
+            <span class="copilot-title">⚖️ AI Governance Agent</span>
+            <div>
+                <span class="badge" style="background:#E0E7FF; color:#3730A3; font-weight:700;">AGENT 06</span>
+                <span class="badge" style="background:#FEF3C7; color:#92400E; font-weight:600;">GOVERNANCE · FOCUS AREA</span>
+            </div>
+        </div>
+        <div class="copilot-sub">Responsible AI, Policy & Compliance</div>
+        <div class="copilot-body">Surfaces approved AI policies, privacy principles, security requirements and responsible-use guidelines.<br><br>- ▸ **Find policies**<br>- ▸ **Explain requirements**<br>- ▸ **Support adoption**<br><br>> 🔒 INTERNAL · SHAREPOINT & COPILOT PLATFORM</div>
+    </div>
+</div>
+
+<!-- Security Pillars -->
+<h2 class="section-header">🛡️ Security, Governance & Responsible AI (6 Core Pillars)</h2>
+<div class="pillars-grid">
+    <div class="pillar-card">
+        <div class="pillar-title">🔒 Zero Trust & Least Privilege</div>
+        <div class="pillar-desc">Strict role-based access, API authentication, and context boundaries. Every agent action operates with minimal requisite privileges.</div>
+    </div>
+    <div class="pillar-card">
+        <div class="pillar-title">🔍 Permission-aware Search</div>
+        <div class="pillar-desc">Internal enterprise data search strictly adheres to authenticated user permissions, preventing cross-tenant information disclosure.</div>
+    </div>
+    <div class="pillar-card">
+        <div class="pillar-title">👤 Human-in-the-Loop</div>
+        <div class="pillar-desc">Autonomous actions with strategic impact, code deployment, or financial consequence require verified operator approval.</div>
+    </div>
+    <div class="pillar-card">
+        <div class="pillar-title">📜 Audit Logging</div>
+        <div class="pillar-desc">Complete cryptographic traceability for every AI query, tool call, configuration change, and administrative operation.</div>
+    </div>
+    <div class="pillar-card">
+        <div class="pillar-title">🛡️ Secure Environments</div>
+        <div class="pillar-desc">Dedicated isolation zones for testing, staging, and production workloads with rigorous secret hygiene and sandboxing.</div>
+    </div>
+    <div class="pillar-card">
+        <div class="pillar-title">🔄 Regular Reviews</div>
+        <div class="pillar-desc">Periodic model alignment assessments, vulnerability scanning, bias mitigation, and regulatory compliance checks.</div>
+    </div>
+</div>
+
+<!-- Table 1: Planning Windows -->
+<h2 class="section-header">📅 Planning Windows 2030–2035 (Table 1)</h2>
+<table class="styled-table">
+    <thead>
+        <tr>
+            <th width="15%">Planning Period</th>
+            <th width="40%">Strategic Focus</th>
+            <th width="45%">Planned Timeframe & Operational Milestones</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2030</span></td>
+            <td><strong>Core platform and shared AI gateway</strong></td>
+            <td>Architecture, security and integration reviews</td>
+        </tr>
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2031</span></td>
+            <td><strong>Security and operations intelligence</strong></td>
+            <td>Controlled pilot and review dates</td>
+        </tr>
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2032</span></td>
+            <td><strong>Knowledge and search federation</strong></td>
+            <td>Permission and source checks</td>
+        </tr>
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2033</span></td>
+            <td><strong>Agent and connector ecosystem</strong></td>
+            <td>Connector and agent workshops</td>
+        </tr>
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2034</span></td>
+            <td><strong>International and industry-specific focus</strong></td>
+            <td>Localization and governance reviews</td>
+        </tr>
+        <tr>
+            <td class="rank-cell"><span class="badge" style="background:#312E81; color:#EEF2FF; font-size:8.5pt; font-weight:700;">2035</span></td>
+            <td><strong>Integrated AI operations ecosystem</strong></td>
+            <td>Maturity, operations and human-in-the-loop review</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<!-- Table 2: Top 250 Ecosystems -->
+<h2 class="section-header">🌐 Top 250 Global Technology Ecosystems 2026 (Table 2)</h2>
+<p style="font-size:8.5pt; color:#64748B; margin-bottom:12px;">
+    The global ecosystem index evaluates platforms by developer reach, connector richness, marketplace maturity, and strategic relevance to the Affronter Mars & Flat-File CMS ecosystem.
+</p>
+
+<table class="styled-table">
+    <thead>
+        <tr>
+            <th width="8%" style="text-align:center;">Rank</th>
+            <th width="32%">Ecosystem / Platform</th>
+            <th width="32%">Category</th>
+            <th width="12%" style="text-align:center;">Score*</th>
+            <th width="16%" style="text-align:center;">Status</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        <tr>
+            <td colspan="5" class="tier-divider tier-1">TIER 1 · RANKS 1–100 · TOP 100 BASELINE</td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#1</td>
+            <td class="eco-name">Microsoft</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">98.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#2</td>
+            <td class="eco-name">GitHub</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">97.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#3</td>
+            <td class="eco-name">Amazon Web Services</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">97.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#4</td>
+            <td class="eco-name">Google</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">96.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#5</td>
+            <td class="eco-name">Apple</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">96.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#6</td>
+            <td class="eco-name">WordPress / WooCommerce</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">95.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#7</td>
+            <td class="eco-name">OpenAI / ChatGPT</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">95.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#8</td>
+            <td class="eco-name">Salesforce</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">94.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#9</td>
+            <td class="eco-name">Shopify</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">94.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#10</td>
+            <td class="eco-name">Meta</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">93.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#11</td>
+            <td class="eco-name">Atlassian</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">93.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#12</td>
+            <td class="eco-name">Slack</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">92.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#13</td>
+            <td class="eco-name">Adobe</td>
+            <td><span class="badge" style="background:#FFF7ED; color:#C2410C; border:1px solid #FFEDD5; font-weight:600;">Design & Creation</span></td>
+            <td style="text-align:center;"><span class="score-cell">92.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#14</td>
+            <td class="eco-name">SAP</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">91.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#15</td>
+            <td class="eco-name">Oracle</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">91.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#16</td>
+            <td class="eco-name">ServiceNow</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">90.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#17</td>
+            <td class="eco-name">NVIDIA</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">90.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#18</td>
+            <td class="eco-name">IBM</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">89.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#19</td>
+            <td class="eco-name">Cloudflare</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">89.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#20</td>
+            <td class="eco-name">Anthropic / Claude</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">88.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#21</td>
+            <td class="eco-name">Docker</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">88.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#22</td>
+            <td class="eco-name">Kubernetes / CNCF</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">87.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#23</td>
+            <td class="eco-name">Red Hat</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">87.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#24</td>
+            <td class="eco-name">Linux Foundation</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">86.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#25</td>
+            <td class="eco-name">Stripe</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">86.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#26</td>
+            <td class="eco-name">PayPal</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">85.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#27</td>
+            <td class="eco-name">HubSpot</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">85.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#28</td>
+            <td class="eco-name">Zoom</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">84.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#29</td>
+            <td class="eco-name">Canva</td>
+            <td><span class="badge" style="background:#FFF7ED; color:#C2410C; border:1px solid #FFEDD5; font-weight:600;">Design & Creation</span></td>
+            <td style="text-align:center;"><span class="score-cell">84.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#30</td>
+            <td class="eco-name">Figma</td>
+            <td><span class="badge" style="background:#FFF7ED; color:#C2410C; border:1px solid #FFEDD5; font-weight:600;">Design & Creation</span></td>
+            <td style="text-align:center;"><span class="score-cell">83.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#31</td>
+            <td class="eco-name">Notion</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">82.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#32</td>
+            <td class="eco-name">GitLab</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">82.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#33</td>
+            <td class="eco-name">Databricks</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">81.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#34</td>
+            <td class="eco-name">Snowflake</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">81.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#35</td>
+            <td class="eco-name">MongoDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">80.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#36</td>
+            <td class="eco-name">Elastic</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">80.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#37</td>
+            <td class="eco-name">HashiCorp</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">79.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#38</td>
+            <td class="eco-name">Postman</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">79.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#39</td>
+            <td class="eco-name">JetBrains</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">78.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#40</td>
+            <td class="eco-name">Visual Studio / VS Code</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">78.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#41</td>
+            <td class="eco-name">Unity</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">77.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#42</td>
+            <td class="eco-name">Epic Games / Unreal Engine</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">77.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#43</td>
+            <td class="eco-name">Steam</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">76.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#44</td>
+            <td class="eco-name">Roblox</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">76.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#45</td>
+            <td class="eco-name">Discord</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">75.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#46</td>
+            <td class="eco-name">Twilio</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">75.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#47</td>
+            <td class="eco-name">MongoDB Atlas</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">74.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#48</td>
+            <td class="eco-name">DigitalOcean</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">74.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#49</td>
+            <td class="eco-name">Vercel</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">73.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#50</td>
+            <td class="eco-name">Netlify</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">73.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#51</td>
+            <td class="eco-name">Automattic / Jetpack</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">72.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#52</td>
+            <td class="eco-name">Wix</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">71.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#53</td>
+            <td class="eco-name">Squarespace</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">71.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#54</td>
+            <td class="eco-name">Webflow</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">70.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#55</td>
+            <td class="eco-name">Drupal</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">70.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#56</td>
+            <td class="eco-name">Joomla</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">69.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#57</td>
+            <td class="eco-name">Shopware</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">69.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#58</td>
+            <td class="eco-name">PrestaShop</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">68.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#59</td>
+            <td class="eco-name">Magento / Adobe Commerce</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">68.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#60</td>
+            <td class="eco-name">BigCommerce</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">67.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#61</td>
+            <td class="eco-name">Alibaba Cloud</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">67.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#62</td>
+            <td class="eco-name">Tencent Cloud</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">66.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#63</td>
+            <td class="eco-name">Huawei Cloud</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">66.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#64</td>
+            <td class="eco-name">Baidu AI Cloud</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">65.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#65</td>
+            <td class="eco-name">ByteDance / TikTok</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">65.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#66</td>
+            <td class="eco-name">Samsung</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">64.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#67</td>
+            <td class="eco-name">Sony PlayStation</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">64.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#68</td>
+            <td class="eco-name">Nintendo</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">63.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#69</td>
+            <td class="eco-name">Xbox</td>
+            <td><span class="badge" style="background:#FDF2F8; color:#9D174D; border:1px solid #FBCFE8; font-weight:600;">Gaming & Community</span></td>
+            <td style="text-align:center;"><span class="score-cell">62.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#70</td>
+            <td class="eco-name">Android</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">62.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#71</td>
+            <td class="eco-name">Chrome</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">61.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#72</td>
+            <td class="eco-name">Mozilla Firefox</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">61.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#73</td>
+            <td class="eco-name">Linux</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">60.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#74</td>
+            <td class="eco-name">Intel</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">60.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#75</td>
+            <td class="eco-name">AMD</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">59.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#76</td>
+            <td class="eco-name">Qualcomm</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">59.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#77</td>
+            <td class="eco-name">Arm</td>
+            <td><span class="badge" style="background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; font-weight:600;">Devices & Operating Systems</span></td>
+            <td style="text-align:center;"><span class="score-cell">58.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#78</td>
+            <td class="eco-name">Cisco</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">58.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#79</td>
+            <td class="eco-name">VMware / Broadcom</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">57.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#80</td>
+            <td class="eco-name">Dell Technologies</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">57.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#81</td>
+            <td class="eco-name">HP</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">56.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#82</td>
+            <td class="eco-name">Lenovo</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">56.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#83</td>
+            <td class="eco-name">Workday</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">55.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#84</td>
+            <td class="eco-name">Intuit</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">54.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#85</td>
+            <td class="eco-name">Sage</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">54.4</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#86</td>
+            <td class="eco-name">Zoho</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">53.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#87</td>
+            <td class="eco-name">Monday.com</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">53.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#88</td>
+            <td class="eco-name">Asana</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">52.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#89</td>
+            <td class="eco-name">Trello</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">52.3</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#90</td>
+            <td class="eco-name">Airtable</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">51.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#91</td>
+            <td class="eco-name">Miro</td>
+            <td><span class="badge" style="background:#FFF7ED; color:#C2410C; border:1px solid #FFEDD5; font-weight:600;">Design & Creation</span></td>
+            <td style="text-align:center;"><span class="score-cell">51.2</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#92</td>
+            <td class="eco-name">Smartsheet</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">50.7</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#93</td>
+            <td class="eco-name">Okta</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">50.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#94</td>
+            <td class="eco-name">Palo Alto Networks</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">49.6</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#95</td>
+            <td class="eco-name">CrowdStrike</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">49.1</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#96</td>
+            <td class="eco-name">Fortinet</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">48.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#97</td>
+            <td class="eco-name">Datadog</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">48.0</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#98</td>
+            <td class="eco-name">Grafana Labs</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">47.5</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#99</td>
+            <td class="eco-name">Confluent</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">46.9</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#100</td>
+            <td class="eco-name">Affronter Ecosystem</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">46.8</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#E2E8F0; color:#1E293B; border:1px solid #CBD5E1; font-weight:600;">Baseline</span></td>
+        </tr>
+        <tr>
+            <td colspan="5" class="tier-divider tier-2">TIER 2 · RANKS 101–150 · RECONSTRUCTED RANGE</td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#101</td>
+            <td class="eco-name">Zapier</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">46.70</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#102</td>
+            <td class="eco-name">Hugging Face</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">46.20</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#103</td>
+            <td class="eco-name">n8n</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">45.75</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#104</td>
+            <td class="eco-name">Odoo</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">45.30</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#105</td>
+            <td class="eco-name">Jenkins</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">44.86</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#106</td>
+            <td class="eco-name">Apache Software Foundation</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">44.41</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#107</td>
+            <td class="eco-name">Redis</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">43.96</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#108</td>
+            <td class="eco-name">Supabase</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">43.51</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#109</td>
+            <td class="eco-name">Neon</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">43.07</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#110</td>
+            <td class="eco-name">Sentry</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">42.62</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#111</td>
+            <td class="eco-name">New Relic</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">42.17</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#112</td>
+            <td class="eco-name">Splunk</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">41.72</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#113</td>
+            <td class="eco-name">Dynatrace</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">41.27</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#114</td>
+            <td class="eco-name">PagerDuty</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">40.83</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#115</td>
+            <td class="eco-name">CircleCI</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">40.38</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#116</td>
+            <td class="eco-name">CloudBees</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">39.93</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#117</td>
+            <td class="eco-name">SonarQube</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">39.48</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#118</td>
+            <td class="eco-name">Argo Project</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">39.03</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#119</td>
+            <td class="eco-name">GitBook</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">38.59</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#120</td>
+            <td class="eco-name">Linear</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">38.14</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#121</td>
+            <td class="eco-name">ClickUp</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">37.69</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#122</td>
+            <td class="eco-name">Basecamp</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">37.24</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#123</td>
+            <td class="eco-name">Calendly</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">36.80</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#124</td>
+            <td class="eco-name">DocuSign</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">36.35</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#125</td>
+            <td class="eco-name">Contentful</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">35.90</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#126</td>
+            <td class="eco-name">Strapi</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">35.36</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#127</td>
+            <td class="eco-name">Sanity</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">34.82</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#128</td>
+            <td class="eco-name">Ghost</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">34.28</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#129</td>
+            <td class="eco-name">Storyblok</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">33.74</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#130</td>
+            <td class="eco-name">Perplexity AI</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">33.20</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#131</td>
+            <td class="eco-name">Mistral AI</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">32.71</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#132</td>
+            <td class="eco-name">Cohere</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">32.22</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#133</td>
+            <td class="eco-name">Stability AI</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">31.72</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#134</td>
+            <td class="eco-name">LangChain</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">31.23</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#135</td>
+            <td class="eco-name">LlamaIndex</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">30.74</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#136</td>
+            <td class="eco-name">Pinecone</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">30.25</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#137</td>
+            <td class="eco-name">Weaviate</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">29.75</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#138</td>
+            <td class="eco-name">Milvus / Zilliz</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">29.26</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#139</td>
+            <td class="eco-name">Qdrant</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">28.77</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#140</td>
+            <td class="eco-name">Neo4j</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">28.28</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#141</td>
+            <td class="eco-name">Teradata</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">27.78</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#142</td>
+            <td class="eco-name">Cloudera</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">27.29</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#143</td>
+            <td class="eco-name">Wiz</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">26.80</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#144</td>
+            <td class="eco-name">Snyk</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">26.33</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#145</td>
+            <td class="eco-name">Zscaler</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">25.86</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#146</td>
+            <td class="eco-name">Rapid7</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">25.39</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#147</td>
+            <td class="eco-name">Proofpoint</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">24.91</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#148</td>
+            <td class="eco-name">Akamai</td>
+            <td><span class="badge" style="background:#FEF2F2; color:#991B1B; border:1px solid #FECACA; font-weight:600;">Network & Security</span></td>
+            <td style="text-align:center;"><span class="score-cell">24.44</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#149</td>
+            <td class="eco-name">Fastly</td>
+            <td><span class="badge" style="background:#EFF6FF; color:#1E40AF; border:1px solid #BFDBFE; font-weight:600;">Cloud & Platforms</span></td>
+            <td style="text-align:center;"><span class="score-cell">23.97</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Gap Filled</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#150</td>
+            <td class="eco-name">Substack</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">23.50</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#F1F5F9; color:#475569; border:1px solid #E2E8F0;">Verified Anchor</span></td>
+        </tr>
+        <tr>
+            <td colspan="5" class="tier-divider tier-3">TIER 3 · RANKS 151–200 · EDITORIAL EXTENSION</td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#151</td>
+            <td class="eco-name">Klaviyo</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">23.35</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#152</td>
+            <td class="eco-name">Mailchimp</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">23.20</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#153</td>
+            <td class="eco-name">Brevo</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">23.05</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#154</td>
+            <td class="eco-name">ActiveCampaign</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.90</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#155</td>
+            <td class="eco-name">Constant Contact</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.75</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#156</td>
+            <td class="eco-name">Semrush</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.59</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#157</td>
+            <td class="eco-name">Ahrefs</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.44</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#158</td>
+            <td class="eco-name">Hootsuite</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.29</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#159</td>
+            <td class="eco-name">Sprout Social</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">22.14</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#160</td>
+            <td class="eco-name">Buffer</td>
+            <td><span class="badge" style="background:#FAF5FF; color:#6B21A8; border:1px solid #E9D5FF; font-weight:600;">Marketing & Customer Experience</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.99</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#161</td>
+            <td class="eco-name">Zendesk</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.84</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#162</td>
+            <td class="eco-name">Intercom</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.69</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#163</td>
+            <td class="eco-name">Freshworks</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.54</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#164</td>
+            <td class="eco-name">Pipedrive</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.39</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#165</td>
+            <td class="eco-name">SugarCRM</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.23</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#166</td>
+            <td class="eco-name">Creatio</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">21.08</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#167</td>
+            <td class="eco-name">Copper</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.93</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#168</td>
+            <td class="eco-name">Keap</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.78</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#169</td>
+            <td class="eco-name">ERPNext</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.63</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#170</td>
+            <td class="eco-name">Acumatica</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.48</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#171</td>
+            <td class="eco-name">Infor</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.33</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#172</td>
+            <td class="eco-name">Epicor</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.18</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#173</td>
+            <td class="eco-name">IFS</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">20.03</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#174</td>
+            <td class="eco-name">QAD</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.88</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#175</td>
+            <td class="eco-name">Celonis</td>
+            <td><span class="badge" style="background:#CFFAFE; color:#155E75; border:1px solid #A5F3FC; font-weight:600;">Enterprise Software</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.73</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#176</td>
+            <td class="eco-name">UiPath</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.57</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#177</td>
+            <td class="eco-name">Automation Anywhere</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.42</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#178</td>
+            <td class="eco-name">Blue Prism</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.27</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#179</td>
+            <td class="eco-name">Camunda</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">19.12</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#180</td>
+            <td class="eco-name">Mendix</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.97</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#181</td>
+            <td class="eco-name">OutSystems</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.82</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#182</td>
+            <td class="eco-name">Retool</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.67</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#183</td>
+            <td class="eco-name">Appsmith</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.52</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#184</td>
+            <td class="eco-name">Bubble</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.37</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#185</td>
+            <td class="eco-name">Glide</td>
+            <td><span class="badge" style="background:#FEF3C7; color:#92400E; border:1px solid #FDE68A; font-weight:600;">Automation & Low-Code</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.21</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#186</td>
+            <td class="eco-name">Framer</td>
+            <td><span class="badge" style="background:#FFF7ED; color:#C2410C; border:1px solid #FFEDD5; font-weight:600;">Design & Creation</span></td>
+            <td style="text-align:center;"><span class="score-cell">18.06</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#187</td>
+            <td class="eco-name">DatoCMS</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.91</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#188</td>
+            <td class="eco-name">Prismic</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.76</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#189</td>
+            <td class="eco-name">Directus</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.61</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#190</td>
+            <td class="eco-name">Payload CMS</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.46</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#191</td>
+            <td class="eco-name">commercetools</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.31</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#192</td>
+            <td class="eco-name">VTEX</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.16</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#193</td>
+            <td class="eco-name">Elastic Path</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">17.01</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#194</td>
+            <td class="eco-name">Ecwid</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.86</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#195</td>
+            <td class="eco-name">OpenCart</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.70</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#196</td>
+            <td class="eco-name">TYPO3</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.55</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#197</td>
+            <td class="eco-name">Craft CMS</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.40</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#198</td>
+            <td class="eco-name">Umbraco</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.25</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#199</td>
+            <td class="eco-name">Webiny</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">16.10</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#200</td>
+            <td class="eco-name">Medusa</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.95</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td colspan="5" class="tier-divider tier-4">TIER 4 · RANKS 201–250 · EDITORIAL EXTENSION</td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#201</td>
+            <td class="eco-name">Saleor</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.80</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#202</td>
+            <td class="eco-name">Sylius</td>
+            <td><span class="badge" style="background:#F0FDF4; color:#166534; border:1px solid #BBF7D0; font-weight:600;">E-Commerce & Content</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.65</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#203</td>
+            <td class="eco-name">Adyen</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.50</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#204</td>
+            <td class="eco-name">Mollie</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.35</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#205</td>
+            <td class="eco-name">Klarna</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.20</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#206</td>
+            <td class="eco-name">Checkout.com</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">15.04</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#207</td>
+            <td class="eco-name">Plaid</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.89</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#208</td>
+            <td class="eco-name">Wise Platform</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.74</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#209</td>
+            <td class="eco-name">Revolut Business</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.59</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#210</td>
+            <td class="eco-name">Square / Block</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.44</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#211</td>
+            <td class="eco-name">Worldpay</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.29</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#212</td>
+            <td class="eco-name">Marqeta</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">14.14</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#213</td>
+            <td class="eco-name">Airwallex</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.99</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#214</td>
+            <td class="eco-name">Rapyd</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.84</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#215</td>
+            <td class="eco-name">Vonage</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.69</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#216</td>
+            <td class="eco-name">Sinch</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.53</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#217</td>
+            <td class="eco-name">Bird / MessageBird</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.38</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#218</td>
+            <td class="eco-name">Mailgun</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.23</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#219</td>
+            <td class="eco-name">Postmark</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">13.08</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#220</td>
+            <td class="eco-name">OneSignal</td>
+            <td><span class="badge" style="background:#E0F2FE; color:#0369A1; border:1px solid #BAE6FD; font-weight:600;">Payments & Communications</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.93</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#221</td>
+            <td class="eco-name">Pusher</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.78</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#222</td>
+            <td class="eco-name">Ably</td>
+            <td><span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #C7D2FE; font-weight:600;">Developer & DevOps</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.63</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#223</td>
+            <td class="eco-name">Algolia</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.48</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#224</td>
+            <td class="eco-name">Typesense</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.33</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#225</td>
+            <td class="eco-name">Meilisearch</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.18</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#226</td>
+            <td class="eco-name">CockroachDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">12.02</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#227</td>
+            <td class="eco-name">PlanetScale</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.87</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#228</td>
+            <td class="eco-name">YugabyteDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.72</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#229</td>
+            <td class="eco-name">Timescale</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.57</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#230</td>
+            <td class="eco-name">InfluxDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.42</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#231</td>
+            <td class="eco-name">MariaDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.27</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#232</td>
+            <td class="eco-name">PostgreSQL Community</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">11.12</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#233</td>
+            <td class="eco-name">Apache Cassandra</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.97</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#234</td>
+            <td class="eco-name">ScyllaDB</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.82</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#235</td>
+            <td class="eco-name">DataStax</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.67</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#236</td>
+            <td class="eco-name">dbt Labs</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.51</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#237</td>
+            <td class="eco-name">Fivetran</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.36</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#238</td>
+            <td class="eco-name">Airbyte</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.21</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#239</td>
+            <td class="eco-name">Matillion</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">10.06</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#240</td>
+            <td class="eco-name">Informatica</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.91</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#241</td>
+            <td class="eco-name">Alteryx</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.76</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#242</td>
+            <td class="eco-name">Qlik</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.61</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#243</td>
+            <td class="eco-name">ThoughtSpot</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.46</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#244</td>
+            <td class="eco-name">Sisense</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.31</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#245</td>
+            <td class="eco-name">Domo</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.16</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#246</td>
+            <td class="eco-name">Metabase</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">9.00</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#247</td>
+            <td class="eco-name">Apache Superset</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">8.85</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#248</td>
+            <td class="eco-name">Rasa</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">8.70</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#249</td>
+            <td class="eco-name">Botpress</td>
+            <td><span class="badge" style="background:#F5F3FF; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">AI & Data</span></td>
+            <td style="text-align:center;"><span class="score-cell">8.55</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+        <tr>
+            <td class="rank-cell">#250</td>
+            <td class="eco-name">Mattermost</td>
+            <td><span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #A7F3D0; font-weight:600;">Productivity & Collaboration</span></td>
+            <td style="text-align:center;"><span class="score-cell">8.40</span></td>
+            <td style="text-align:center;"><span class="badge" style="background:#EDE9FE; color:#5B21B6; border:1px solid #DDD6FE; font-weight:600;">Editorial Extension</span></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<!-- Table 3: Mars Integration Atlas -->
+<h2 class="section-header">🛰️ Mars Integration Atlas 2026: Top 13 Ecosystems & Connectors (Table 3)</h2>
+<p style="font-size:8.5pt; color:#64748B; margin-bottom:12px;">
+    In-depth overview of the 13 leading cloud and developer platforms with exact connector numbers, functional scopes, and top 10 categories for Mars planetary integration.
+</p>
+
+<table class="styled-table atlas-table">
+    <thead>
+        <tr>
+            <th width="6%" style="text-align:center;">#</th>
+            <th width="20%">Ecosystem</th>
+            <th width="18%">Connectors & Integrations</th>
+            <th width="31%">Description & Focus Area</th>
+            <th width="25%">Top 10 Categories</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">1</td>
+            <td><strong>Microsoft Power Platform</strong></td>
+            <td><kbd>1,701 connectors</kbd><br><sub>As of Nov 19, 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Connector library for Power Automate, Power Apps and Azure Logic Apps; links Microsoft 365, Dataverse, Azure and third-party services through triggers and actions.</p></td>
+            <td><ol><li>Premium connectors <strong>(1,488)</strong></li><li>Standard connectors <strong>(169)</strong></li><li>Deprecated connectors <strong>(44)</strong></li><li>MCP server connectors for AI agents <strong>(n/a)</strong></li><li>AI / Agents <strong>(n/a)</strong></li><li>Business Management <strong>(n/a)</strong></li><li>Collaboration <strong>(n/a)</strong></li><li>Communication <strong>(n/a)</strong></li><li>Data <strong>(n/a)</strong></li><li>IT Operations <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">2</td>
+            <td><strong>GitHub Marketplace</strong></td>
+            <td><kbd>> 23,000 Actions</kbd><br><sub>2025 study (4-month collection)</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Marketplace for GitHub Actions and GitHub Apps; adds CI/CD, security scanning, code review and AI agents to repositories.</p></td>
+            <td><ol><li>Actions (CI/CD building blocks) <strong>(> 23,000)</strong></li><li>GitHub Apps <strong>(n/a)</strong></li><li>Continuous Integration <strong>(n/a)</strong></li><li>Deployment <strong>(n/a)</strong></li><li>Security / Code Scanning <strong>(n/a)</strong></li><li>Code Review <strong>(n/a)</strong></li><li>Testing <strong>(n/a)</strong></li><li>Dependency Management <strong>(n/a)</strong></li><li>Monitoring <strong>(n/a)</strong></li><li>AI Assisted <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">3</td>
+            <td><strong>AWS Marketplace</strong></td>
+            <td><kbd>≈ 40,000 applications</kbd><br><sub>As of August 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Amazon Web Services software catalog: SaaS, server images, containers, ML models, data and services, billed through the AWS account.</p></td>
+            <td><ol><li>AI agents (all offerings) <strong>(> 4,000)</strong></li><li>AI Agents & Tools (category) <strong>(> 3,400)</strong></li><li>SaaS <strong>(n/a)</strong></li><li>AMI (server images) <strong>(n/a)</strong></li><li>Container <strong>(n/a)</strong></li><li>Machine Learning <strong>(n/a)</strong></li><li>Data <strong>(n/a)</strong></li><li>Professional Services <strong>(n/a)</strong></li><li>Security <strong>(n/a)</strong></li><li>DevOps <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">4</td>
+            <td><strong>Google Workspace Marketplace</strong></td>
+            <td><kbd>≈ 5,500 add-ons</kbd><br><sub>As of Dec 3, 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Add-ons and integrations for Gmail, Drive, Docs, Sheets, Calendar, Meet and Gemini; about 4,100 developers publish there.</p></td>
+            <td><ol><li>Productivity <strong>(1,237)</strong></li><li>Utilities <strong>(1,133)</strong></li><li>Business Tools <strong>(≈ 1,100)</strong></li><li>Office Applications <strong>(862)</strong></li><li>Communication <strong>(671)</strong></li><li>Education <strong>(546)</strong></li><li>Marketing & Analytics <strong>(527)</strong></li><li>Creative Tools <strong>(385)</strong></li><li>Sales & CRM <strong>(368)</strong></li><li>Administration & Management <strong>(311)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">5</td>
+            <td><strong>Apple App Store</strong></td>
+            <td><kbd>2,979,123 apps</kbd><br><sub>As of Dec 3, 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Official distribution channel for iOS, iPadOS, macOS, watchOS and tvOS apps, with more than 1.26 million publishers.</p></td>
+            <td><ol><li>Games <strong>(304,227)</strong></li><li>Education <strong>(n/a)</strong></li><li>Business <strong>(n/a)</strong></li><li>Lifestyle <strong>(n/a)</strong></li><li>Utilities <strong>(n/a)</strong></li><li>Health & Fitness <strong>(n/a)</strong></li><li>Finance <strong>(n/a)</strong></li><li>Productivity <strong>(n/a)</strong></li><li>Entertainment <strong>(n/a)</strong></li><li>Shopping <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">6</td>
+            <td><strong>WordPress.org / WooCommerce</strong></td>
+            <td><kbd>> 81,000 plugins</kbd><br><sub>As of December 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">The largest free plugin directory on the web; WooCommerce turns WordPress into a shop platform.</p></td>
+            <td><ol><li>Page Builder <strong>(n/a)</strong></li><li>SEO <strong>(n/a)</strong></li><li>Forms <strong>(n/a)</strong></li><li>Performance / Cache <strong>(n/a)</strong></li><li>E-Commerce <strong>(n/a)</strong></li><li>Security <strong>(n/a)</strong></li><li>Backup & Migration <strong>(n/a)</strong></li><li>Spam protection <strong>(n/a)</strong></li><li>Email / SMTP <strong>(n/a)</strong></li><li>Analytics <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">7</td>
+            <td><strong>OpenAI / ChatGPT</strong></td>
+            <td><kbd>not publicly disclosed</kbd><br><sub></sub></td>
+            <td><p style="margin:0; line-height:1.4;">Platform for GPTs, apps in ChatGPT and connectors to third-party services; developers integrate models through the OpenAI API.</p></td>
+            <td><ol><li>Writing <strong>(n/a)</strong></li><li>Productivity <strong>(n/a)</strong></li><li>Research & Analysis <strong>(n/a)</strong></li><li>Programming <strong>(n/a)</strong></li><li>Education <strong>(n/a)</strong></li><li>Lifestyle <strong>(n/a)</strong></li><li>DALL·E / Images <strong>(n/a)</strong></li><li>Connectors <strong>(n/a)</strong></li><li>Apps in ChatGPT <strong>(n/a)</strong></li><li>Agents <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">8</td>
+            <td><strong>Salesforce AppExchange</strong></td>
+            <td><kbd>5,877 apps</kbd><br><sub>As of Jun 3, 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Enterprise marketplace for Salesforce: apps, agents and experts for CRM, service, marketing and analytics.</p></td>
+            <td><ol><li>Sales <strong>(n/a)</strong></li><li>Customer Service <strong>(n/a)</strong></li><li>Marketing <strong>(n/a)</strong></li><li>Analytics <strong>(n/a)</strong></li><li>IT & Administration <strong>(n/a)</strong></li><li>Collaboration <strong>(n/a)</strong></li><li>Commerce <strong>(n/a)</strong></li><li>Finance <strong>(n/a)</strong></li><li>HR <strong>(n/a)</strong></li><li>Integration <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">9</td>
+            <td><strong>Shopify App Store</strong></td>
+            <td><kbd>22,905 apps</kbd><br><sub>As of Jul 7, 2026 · 122 categories</sub></td>
+            <td><p style="margin:0; line-height:1.4;">App marketplace for Shopify merchants: marketing, shipping, reviews, upsell, SEO and analytics.</p></td>
+            <td><ol><li>Analytics <strong>(1,257)</strong></li><li>Upsell & Cross-sell <strong>(951)</strong></li><li>Shipping <strong>(942)</strong></li><li>Discounts <strong>(917)</strong></li><li>SEO <strong>(884)</strong></li><li>Chat <strong>(852)</strong></li><li>Email marketing <strong>(n/a)</strong></li><li>Reviews <strong>(n/a)</strong></li><li>Store Design <strong>(n/a)</strong></li><li>Fulfillment <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">10</td>
+            <td><strong>Meta for Developers</strong></td>
+            <td><kbd>not publicly disclosed</kbd><br><sub></sub></td>
+            <td><p style="margin:0; line-height:1.4;">Developer platform for Facebook, Instagram, WhatsApp and Messenger, with Graph API, login, ads and business integrations.</p></td>
+            <td><ol><li>Facebook Login <strong>(n/a)</strong></li><li>Graph API <strong>(n/a)</strong></li><li>Marketing API <strong>(n/a)</strong></li><li>WhatsApp Business Platform <strong>(n/a)</strong></li><li>Messenger Platform <strong>(n/a)</strong></li><li>Instagram Platform <strong>(n/a)</strong></li><li>Meta Pixel / Conversions API <strong>(n/a)</strong></li><li>Commerce / Shops <strong>(n/a)</strong></li><li>Threads API <strong>(n/a)</strong></li><li>Llama (open-source models) <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">11</td>
+            <td><strong>Atlassian Marketplace</strong></td>
+            <td><kbd>> 6,000 cloud apps</kbd><br><sub>As of June/October 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Apps and agents for Jira, Confluence, Jira Service Management and Bitbucket; more than 3,700 public Forge apps and more than 10,000 custom Forge apps.</p></td>
+            <td><ol><li>Public Forge apps <strong>(> 3,700)</strong></li><li>Custom Forge apps <strong>(> 10,000)</strong></li><li>Agents (Rovo) <strong>(n/a)</strong></li><li>Project Management <strong>(n/a)</strong></li><li>Software Development <strong>(n/a)</strong></li><li>Artificial Intelligence <strong>(n/a)</strong></li><li>Admin Tools <strong>(n/a)</strong></li><li>Data & Analytics <strong>(n/a)</strong></li><li>Content & Communication <strong>(n/a)</strong></li><li>Runs on Atlassian <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">12</td>
+            <td><strong>Slack Marketplace</strong></td>
+            <td><kbd>> 2,600 apps</kbd><br><sub>As of October 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Apps, workflows and AI agents for Slack; connects calendars, files, tickets, code and CRM directly to channels.</p></td>
+            <td><ol><li>Video & Meetings <strong>(n/a)</strong></li><li>Project Management <strong>(n/a)</strong></li><li>Files & Storage <strong>(n/a)</strong></li><li>Calendar <strong>(n/a)</strong></li><li>Developer Tools <strong>(n/a)</strong></li><li>CRM & Sales <strong>(n/a)</strong></li><li>HR <strong>(n/a)</strong></li><li>Customer Support <strong>(n/a)</strong></li><li>Analytics <strong>(n/a)</strong></li><li>AI agents & assistants <strong>(n/a)</strong></li></ol></td>
+        </tr>
+        <tr>
+            <td class="rank-cell" style="font-size:11pt; color:#312E81;">13</td>
+            <td><strong>Adobe Exchange</strong></td>
+            <td><kbd>“Thousands” of apps (per Adobe)</kbd><br><sub>As of December 2026</sub></td>
+            <td><p style="margin:0; line-height:1.4;">Marketplace for Creative Cloud plugins (UXP/CEP) plus Experience Cloud applications and solutions.</p></td>
+            <td><ol><li>Commerce apps <strong>(> 201)</strong></li><li>App Builder apps <strong>(> 112)</strong></li><li>GenStudio apps <strong>(> 6)</strong></li><li>Creative Cloud plugins <strong>(n/a)</strong></li><li>Experience Manager <strong>(n/a)</strong></li><li>Journey Optimizer <strong>(n/a)</strong></li><li>Experience Platform <strong>(n/a)</strong></li><li>Marketo Engage <strong>(n/a)</strong></li><li>Workfront <strong>(n/a)</strong></li><li>Campaign <strong>(n/a)</strong></li></ol></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<!-- Flat File CMS Architecture -->
+<h2 class="section-header">🏰 Affronter Fortress AI Flat File CMS Architecture</h2>
+<p style="font-size:9pt; color:#475569; margin-bottom:12px;">
+    <strong>The Next Generation AI-Native Flat File Content Management Platform.</strong> Designed for extreme security, sub-millisecond execution, zero database attack surface, and seamless AI agent integration.
+</p>
+
+<div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:16px;">
+    <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px; border-radius:8px;">
+        <h3 style="font-size:9pt; font-weight:700; color:#0F172A; margin-bottom:6px;">🚀 Vision & Principles</h3>
+        <p style="font-size:8pt; color:#475569; line-height:1.4;">
+            A world where digital platforms are immune to database-driven exploits, lightning fast by default, and natively collaborative with autonomous AI agents. Content is stored in human-readable Markdown/YAML, versioned via Git, and cached in memory.
+        </p>
+    </div>
+    <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:12px; border-radius:8px;">
+        <h3 style="font-size:9pt; font-weight:700; color:#0F172A; margin-bottom:6px;">🧠 AI-Native Architecture</h3>
+        <p style="font-size:8pt; color:#475569; line-height:1.4;">
+            Every content entry, asset, and configuration is directly accessible to AI agents via authenticated Model Context Protocol (MCP) endpoints, structured schemas, semantic embeddings, and automated validation gates.
+        </p>
+    </div>
+</div>
+
+<h3 style="font-size:9.5pt; font-weight:700; color:#0F172A; margin-bottom:6px;">📂 Repository & Project Structure</h3>
+<pre class="code-box">
+affronter-fortress-ai-flat-file-cms/
+├── app/                  # Application Core (Routing, Rendering, AI Gateway)
+├── content/              # Flat-File Storage (Markdown, Frontmatter YAML, JSON)
+├── config/               # System & Security Configuration (Zero-Trust)
+├── public/               # Web Root (Static Assets, Index Entry Point)
+├── storage/              # Cache, Sessions & Secure Audit Logs
+├── themes/               # Responsive, Accessible Theme Engine
+├── plugins/              # Extensible Plugin & Connector Framework
+├── tests/                # Automated Unit, Integration & Security Tests
+├── vendor/               # Composer Dependencies (PHP >= 8.2)
+│
+├── README.md             # Repository Documentation & Command Center
+├── composer.json         # PHP Dependency Manifest
+├── LICENSE               # MIT License Declaration
+└── .gitignore            # Git Exclusion Rules
+</pre>
+
+<!-- Full-Width Footer Magiccards -->
+<h2 class="section-header">✨ Full-Width Footer Magiccards</h2>
+
+<div class="footer-magiccard magiccard-1">
+    <div class="magiccard-title">🌐 Magiccard 01 · My Portfolio (Digital Ecosystem & Web Platforms)</div>
+    <div class="magiccard-content">
+        A curated gateway to our enterprise platforms, specialized e-commerce destinations, technical knowledge hubs, and decentralized community spaces:
+        <ul>
+            <li><strong>cms-blogger.eu:</strong> Central Technology Blog, Community Hub & Connected MCP Server for autonomous AI operations.</li>
+            <li><strong>hitozon.com:</strong> Modern E-Commerce Platform with multi-vendor connectivity, dynamic cataloging, and intelligent search.</li>
+            <li><strong>kosmetik-welten.de:</strong> Premium Cosmetics, Skincare Commerce Ecosystem, and planetary brand development (Mars Cosmetics).</li>
+            <li><strong>unisex-parfuem.de:</strong> Specialized Niche Fragrance Portal, Olfactory Knowledge Base, and automated product feeds.</li>
+            <li><strong>affronter-gmbh.com & affronter-group.com:</strong> Corporate Business Operations, Enterprise Governance, and Strategic Technology Holdings.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="footer-magiccard magiccard-2">
+    <div class="magiccard-title">🪐 Magiccard 02 · Mars Vision & Near-Future Planetary Computing Agenda</div>
+    <div class="magiccard-content">
+        Architecting robust, ultra-reliable autonomous computation systems capable of operating under deep-space constraints:
+        <ul>
+            <li><strong>Communication Latency:</strong> One-way signal delays of 3 to 22 minutes demand full local autonomy without cloud roundtrip dependencies.</li>
+            <li><strong>Decentralized Resilience:</strong> Store-and-forward synchronization, conflict-free replicated data types (CRDTs), and flat-file immutable state.</li>
+            <li><strong>Resource Efficiency:</strong> Minimal CPU/memory overhead, hardened against radiation-induced bitflips through redundant checksumming.</li>
+            <li><strong>Interplanetary Roadmap:</strong> Grounding Earth-to-Mars communication standards into practical open-source flat-file protocols.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="footer-magiccard magiccard-3">
+    <div class="magiccard-title">🛡️ Magiccard 03 · AI Development Philosophy & Defensive Engineering</div>
+    <div class="magiccard-content">
+        Core tenets governing every line of code produced across our engineering teams and autonomous Copilot agents:
+        <ul>
+            <li><strong>Security by Design & OWASP Top 10:</strong> Proactive defense against injection, broken access control, and supply-chain tampering.</li>
+            <li><strong>Privacy by Design & Data Sovereignty:</strong> Zero unauthorized telemetry, localized computation, and strict tenant isolation.</li>
+            <li><strong>Human-in-the-Loop Governance:</strong> Strategic authority remains with human operators; agents propose, humans approve.</li>
+            <li><strong>Defensive Code Quality:</strong> Rigorous static analysis, mutation testing, and complete audit logging for every automated action.</li>
+        </ul>
+    </div>
+</div>
+
+<div style="margin-top:24px; padding-top:12px; border-top:1px solid #E2E8F0; display:flex; justify-content:space-between; font-size:7.5pt; color:#64748B;">
+    <div>© 2026 Affronter AI Development & Services. Released under the MIT License.</div>
+    <div>Connected MCP Server: <strong>cms-blogger.eu</strong> | Mars Ecosystem 2026–2035</div>
+</div>
+
+</body>
+</html>
